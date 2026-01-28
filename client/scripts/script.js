@@ -173,7 +173,7 @@ function aSetMode(aNewMode){
         .then(function (response){
             return response.text();
         }).then(function(text){
-            return(text.trim().toLocaleLowerCase)
+            return(text.trim().toLowerCase())
         });
     }
 
