@@ -26,7 +26,7 @@ let aTies = 0;
 //Change this to our API endpoints that return a random move as a string
 //Example options your API could return "rock", "paper", "scissor"
 //Create a variable to have our URL
-const aCpuApiUrl ="https://rpsdemov1-bad6e5b0eff8bxdc.westus3-01.azurewebsites.net/api/rps/rps";
+const aCpuApiUrl ="https://rpsmyapiva-cgcgg7h7eua3ccfe.westus3-01.azurewebsites.net/RPS/ComputerRnd";
 
 
 ///------------------------------- DOM References --------------------------------------///
